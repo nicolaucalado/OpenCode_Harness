@@ -66,7 +66,7 @@ Copie a linha ao criar a issue. Marque `[x]` só depois do merge.
 | 07 | IA generativa e agentes | `dio/07-ia-agentes` | [x] |
 | 08 | Desafio: detecção de anomalias | repo separado: [deteccao-fraude-cartao-santander](https://github.com/nicolaucalado/deteccao-fraude-cartao-santander) | [x] |
 | 09 | Projeto: Assistente Inteligente de Vendas | `dio/09-assistente-vendas` | [x] |
-| 10 | README de portfólio + revisão final | `dio/10-portfolio` | [ ] *(em PR — marcar `[x]` após merge)* |
+| 10 | README de portfólio + revisão final | `dio/10-portfolio` | [ ] *(aguardando PR — marcar `[x]` após merge)* |
 
 > O projeto de conclusão da trilha neste repositório é o **Assistente Inteligente de Vendas**;
 > problema, arquitetura e trade-offs estão em [PROJETO-ASSISTENTE-VENDAS.md](PROJETO-ASSISTENTE-VENDAS.md).
