@@ -40,8 +40,11 @@ OpenCode_Harness/
 │   ├── GITHUB-MCP.md               # MCP do GitHub
 │   ├── DIO-ROADMAP.md              # mapa da trilha + checklist
 │   ├── PROJETO-ASSISTENTE-VENDAS.md # arquitetura e decisões do projeto final
+│   ├── DADOS.md                    # origem e licença dos datasets
 │   ├── FACT-CHECK.md               # fontes e incertezas
 │   └── COPILOT-PROMPT.md           # prompt pronto para o Copilot
+├── agent/                          # persona e base de conhecimento do DIO Agent
+├── skills/                         # habilidades de mentoria e estudo do DIO Agent
 ├── notebooks/                      # entregas da DIO
 ├── src/opencode_harness/           # código testável
 ├── tests/
@@ -70,7 +73,19 @@ OpenCode_Harness/
 O assistente responde perguntas de vendas em português sobre SQLite, com roteamento por
 intenção e fallback por agente. Problema, arquitetura e trade-offs:
 **[docs/PROJETO-ASSISTENTE-VENDAS.md](docs/PROJETO-ASSISTENTE-VENDAS.md)**.
+Os dados usados nas aulas 04–07 e no projeto final são sintéticos e reprodutíveis (nenhum
+dado bruto entra no Git); detalhes e política de dados em **[docs/DADOS.md](docs/DADOS.md)**.
 Todos os notebooks são commitados com saídas e rodam sem chave de API.
+
+### Repositórios irmãos do bootcamp
+
+Os outros dois projetos divulgados na trilha **Santander — Dados com Python e IA (DIO)** foram
+publicados em repositórios dedicados:
+
+| Projeto | Repositório | Destaque |
+|---|---|---|
+| **Detecção de anomalias / fraude em cartão** | [deteccao-fraude-cartao-santander](https://github.com/nicolaucalado/deteccao-fraude-cartao-santander) | Notebook completo comparando Regressão Logística, Random Forest, XGBoost e Dummy, com GridSearchCV, análise de limiares e explicações SHAP (CSV excluído pelo `.gitignore`). |
+| **DataPilot (painel + chat com ferramentas)** | [datapilot-vendas](https://github.com/nicolaucalado/datapilot-vendas) | App Streamlit com chat via tool calling (10 ferramentas validadas via OpenRouter + modo demonstração sem chave) e suíte de testes com pytest. |
 
 ## Quickstart
 

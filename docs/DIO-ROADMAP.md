@@ -64,13 +64,15 @@ Copie a linha ao criar a issue. Marque `[x]` só depois do merge.
 | 05 | Análise exploratória de dados | `dio/05-eda` | [x] |
 | 06 | Machine Learning — baseline | `dio/06-ml-baseline` | [x] |
 | 07 | IA generativa e agentes | `dio/07-ia-agentes` | [x] |
-| 08 | Desafio: detecção de anomalias | `dio/08-anomalias` | [ ] |
+| 08 | Desafio: detecção de anomalias | repo separado: [deteccao-fraude-cartao-santander](https://github.com/nicolaucalado/deteccao-fraude-cartao-santander) | [x] |
 | 09 | Projeto: Assistente Inteligente de Vendas | `dio/09-assistente-vendas` | [x] |
-| 10 | README de portfólio + revisão final | `dio/10-portfolio` | [ ] |
+| 10 | README de portfólio + revisão final | `dio/10-portfolio` | [ ] *(aguardando PR — marcar `[x]` após merge)* |
 
-> O projeto de conclusão da trilha é o **Assistente Inteligente de Vendas**; problema, arquitetura
-> e trade-offs estão em [PROJETO-ASSISTENTE-VENDAS.md](PROJETO-ASSISTENTE-VENDAS.md). O desafio de
-> detecção de anomalias (08) continua no mapa como atividade separada.
+> O projeto de conclusão da trilha neste repositório é o **Assistente Inteligente de Vendas**;
+> problema, arquitetura e trade-offs estão em [PROJETO-ASSISTENTE-VENDAS.md](PROJETO-ASSISTENTE-VENDAS.md).
+> Os outros dois projetos divulgados no bootcamp estão publicados em repositórios dedicados:
+> [deteccao-fraude-cartao-santander](https://github.com/nicolaucalado/deteccao-fraude-cartao-santander)
+> (item 08) e [datapilot-vendas](https://github.com/nicolaucalado/datapilot-vendas).
 
 ## Prompts úteis no dia a dia
 
@@ -94,8 +96,8 @@ decisões, trade-offs e o que eu faria com mais tempo.
 
 ## Critérios de "pronto para portfólio"
 
-- [ ] README do repositório explica o problema, os dados e como rodar.
-- [ ] Cada notebook tem objetivo, método e conclusão em linguagem simples.
-- [ ] Pelo menos um teste automatizado por módulo de `src/`.
-- [ ] CI verde e histórico de PRs revisados.
-- [ ] Nenhum segredo, `.env` ou dado bruto no histórico (`git log --all -- .env`).
+- [x] README do repositório explica o problema, os dados e como rodar (com links para `docs/DADOS.md`, `docs/PROJETO-ASSISTENTE-VENDAS.md` e repositórios irmãos).
+- [x] Cada notebook tem objetivo, método e conclusão em linguagem simples (conferido em `dio-01` a `dio-07` e `projeto-assistente-vendas`).
+- [x] Pelo menos um teste automatizado por módulo de `src/` (9/9 módulos cobertos em `tests/`).
+- [x] CI verde e histórico de PRs revisados (PRs #2–#14 mergeados).
+- [x] Nenhum segredo, `.env` ou dado bruto no histórico (`git log --all -- .env data/raw data/processed` vazio).
